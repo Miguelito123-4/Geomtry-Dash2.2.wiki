@@ -18,4 +18,4 @@ Montaje mecánico Ensambla la estructura, instala guías y motores.
 
 Instalación electrónica Conecta motores al Arduino, carga firmware GRBL Software y pruebas Usa programas como Universal Gcode Sender y diseña piezas en CAD/CAM.
 
-![alt](https://blog.bricogeek.com/noticias/diy/un-plotter-cnc-casero-hecho-con-piezas-recicladas-de-una-impresora/)
+![alt](https://blog.bricogeek.com/img_cms/3569-un-plotter-cnc-casero-hecho-con-piezas-recicladas-de-una-impresora.jpg)
