@@ -2,10 +2,6 @@ El repositorio original del colaborador tiene también cómo se conectan los cab
 
 Descarga el GRBL para el arduino uno usando los motores 28BYJ-48: https://github.com/TGit-Tech/GRBL-28byj-48
 
-Aquí puedes conseguir el arduino uno: https://supertoolslp.blogspot.com/p/tienda.html
-
-Aquí puedes encontrar el kit de piñones y las cremalleras: https://acortar.link/WIPtPu
-
 Aquí puedes encontrar los motores 28BYJ-48: https://acortar.link/gEx16l
 
 Descargar Universal G-Code Sender: https://winder.github.io/ugs_website/
