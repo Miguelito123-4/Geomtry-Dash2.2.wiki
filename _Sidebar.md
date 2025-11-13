@@ -10,3 +10,4 @@ Servomotor SG90
 Lápiz/marcador
  ## el software: GRBL, CNCjs. Para diseñar, usa Inkscape para convertir imágenes a G-code, Candle o CNCjs para controlar la CNC desde el PC, y GRBL como firmware para Arduino. 
 ### El proceso es: diseñas en Inkscape, conviertes a G-code, envías las órdenes al Arduino.
+
